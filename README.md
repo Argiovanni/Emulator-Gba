@@ -1,17 +1,7 @@
-# Emulator-Gba
+# Emulator-Bank
 
-Un émulateur **Game Boy Advance** écrit pour Linux.  
-Ce projet a un but éducatif et expérimental : comprendre le fonctionnement interne de la GBA et apprendre à concevoir un émulateur bas niveau.  
-
----
-
-## ⚡️ Fonctionnalités prévues
-- [ ] Chargement de ROMs GBA  
-- [ ] CPU ARM7TDMI (instruction set partiel puis complet)  
-- [ ] Mémoire et mapping GBA  
-- [ ] Affichage vidéo (mode 3/4/5 dans un premier temps)  
-- [ ] Entrées (clavier → boutons GBA)  
-- [ ] Son (à implémenter plus tard)  
+Une bibliothèque d'émulateur écrit pour Linux.  
+Ce projet a un but éducatif et expérimental : comprendre le fonctionnement interne de différent hardware et apprendre à concevoir un émulateur bas niveau. 
 
 ---
 
@@ -22,15 +12,28 @@ Ce projet a un but éducatif et expérimental : comprendre le fonctionnement int
 TODO:
 
 
-### Compilation
+### Compilation et Exécution
 
-TODO:
+Pour compiler l'émulateur X dont le code est dans le dossier X_src : 
+- créer un dossier `build_X` et se placer dedans
+- faire `$ cmake .. `
+- puis `$ make`
+- binare exéccutable est nommé `X`
 
+ex avec Chip8 (dont le code est dans Chip8_src) : 
+```bash
+mkdir build_Chip8
+cd build_Chip8
+cmake ..
+make
+```
 
-### Exécution
-
-TODO:
-
+Pour l'exécution : [actuellement seulement l'émulateur Chip8 est fonctionel]
+#### Chip8
+```bash
+cd build_Chip8
+./Chip8 <Scale> <Delay> <Path_to_ROM_file>
+```
 
 ---
 
